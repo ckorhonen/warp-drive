@@ -16,6 +16,13 @@ pointer to both documents, and this evidence file. No AppleTV source was changed
 
 ## Remote checks
 
-Pending after the scoped commit is pushed. Record the exact commit SHA, branch,
-public visibility, and private vulnerability reporting setting here after
-readback.
+- The scoped commit is `d8a720e32b7e2f4ba02608b5333e0a74f41c1abb`.
+- `origin/main` read back to the same SHA after push. The working tree is clean.
+- GitHub repository metadata read back `visibility: public`, default branch
+  `main`, and admin permission for the connected account.
+- `GET /repos/ckorhonen/warp-drive/private-vulnerability-reporting` returned
+  `{ "enabled": false }`, so private vulnerability reporting is currently off.
+- The endpoint is supported, but the available local GitHub CLI/API credential
+  was rejected. The authorized enable attempt returned HTTP 401
+  `Requires authentication`. The connected GitHub app exposes no write method
+  for this repository setting. No claim is made that the setting was enabled.
