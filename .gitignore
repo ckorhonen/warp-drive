@@ -1,0 +1,13 @@
+/build/
+/Output/
+/dist/
+/Screenshots/
+.DS_Store
+*.raw
+*.bgra
+*.mov
+*.mp4
+*.zip
+*.saver/
+__pycache__/
+.venv/

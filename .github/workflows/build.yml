@@ -1,0 +1,24 @@
+name: macOS build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build and check the universal screen saver
+        run: |
+          ./build.sh
+          archs=$(lipo -archs "Output/Warp Drive.saver/Contents/MacOS/WarpDrive")
+          [[ "$archs" == *arm64* && "$archs" == *x86_64* ]]
+          test "$(stat -f %z Resources/Horizon.lut)" -eq 8939520
