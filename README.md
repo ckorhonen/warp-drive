@@ -21,3 +21,8 @@ The screen saver runs silently and works offline. To uninstall it, select anothe
 With the Xcode command line tools installed, run `./build.sh`. The local build appears in `Output/Warp Drive.saver`.
 
 See [Development](Docs/Development.md) for the rendering details, playback checks and video export instructions.
+
+## Project information
+
+Warp Drive is licensed under the [MIT License](LICENSE). Please follow the
+[security policy](SECURITY.md) for private vulnerability reports.
