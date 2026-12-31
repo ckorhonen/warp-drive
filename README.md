@@ -26,3 +26,46 @@ See [Development](Docs/Development.md) for the rendering details, playback check
 
 Warp Drive is licensed under the [MIT License](LICENSE). Please follow the
 [security policy](SECURITY.md) for private vulnerability reports.
+
+<!-- BEGIN FLIGHT GALLERY -->
+## The other flights
+
+<div align="center">
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/ckorhonen/warp-farpoint">
+<img src="Docs/Flights/farpoint.jpg" width="240" alt="Farpoint preview — A distant sun through blue and copper clouds">
+<br><strong>Farpoint</strong></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/ckorhonen/warp-blueshift">
+<img src="Docs/Flights/blueshift.jpg" width="240" alt="Blueshift preview — Blue clouds curling around a white opening">
+<br><strong>Blueshift</strong></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/ckorhonen/warp-crimson-drift">
+<img src="Docs/Flights/crimson-drift.jpg" width="240" alt="Crimson Drift preview — Scarlet clouds with dark pockets and distant lightning">
+<br><strong>Crimson Drift</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/ckorhonen/warp-emberfall">
+<img src="Docs/Flights/emberfall.jpg" width="240" alt="Emberfall preview — A rolling storm of glowing fragments and hot cinders">
+<br><strong>Emberfall</strong></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/ckorhonen/warp-slipstream">
+<img src="Docs/Flights/slipstream.jpg" width="240" alt="Slipstream preview — Blue shafts of light bending through a turning current">
+<br><strong>Slipstream</strong></a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/ckorhonen/warp-prism-run">
+<img src="Docs/Flights/prism-run.jpg" width="240" alt="Prism Run preview — Fine white stars with restrained spectral edges on long trails">
+<br><strong>Prism Run</strong></a>
+</td>
+</tr>
+</table>
+</div>
+<!-- END FLIGHT GALLERY -->

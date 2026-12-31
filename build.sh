@@ -12,6 +12,10 @@ clang "${base[@]}" "${native[@]}" -arch arm64 -arch x86_64 -bundle Sources/WDRen
 cp Sources/Info.plist "$contents/"
 cp Resources/Flight.metal Resources/Horizon.lut Resources/thumbnail.png Resources/thumbnail@2x.png "$contents/Resources/"
 plutil -lint "$contents/Info.plist"
+# A synced Documents folder may set FinderInfo on a new bundle directory.
+if xattr -p com.apple.FinderInfo "$bundle" >/dev/null 2>&1; then
+    xattr -d com.apple.FinderInfo "$bundle"
+fi
 codesign --force --sign - --timestamp=none "$bundle"
 codesign --verify --strict --verbose=2 "$bundle"
 lipo -archs "$contents/MacOS/WarpDrive"
