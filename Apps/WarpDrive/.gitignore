@@ -1,0 +1,4 @@
+# Local QA/build output
+build/
+DerivedData/
+*.xcuserstate

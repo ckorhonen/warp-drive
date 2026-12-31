@@ -1,0 +1,81 @@
+{
+  "name": "Warp Collection Pack",
+  "draft": true,
+  "primary": "Warp Drive",
+  "bundle_usd": "9.99",
+  "a_la_carte_usd": "13.93",
+  "savings_usd": "3.94",
+  "percent_off": 28.3,
+  "items": [
+    {
+      "product": "Warp Drive",
+      "platforms": [
+        "MAC_OS",
+        "TV_OS"
+      ],
+      "bundle_id": "codes.v1be.warpdrive",
+      "apple_id": "6853107315",
+      "usd": "1.99"
+    },
+    {
+      "product": "Blueshift",
+      "platforms": [
+        "MAC_OS",
+        "TV_OS"
+      ],
+      "bundle_id": "codes.v1be.blueshift",
+      "apple_id": "6854876562",
+      "usd": "1.99"
+    },
+    {
+      "product": "Farpoint",
+      "platforms": [
+        "MAC_OS",
+        "TV_OS"
+      ],
+      "bundle_id": "codes.v1be.farpoint",
+      "apple_id": "6854876680",
+      "usd": "1.99"
+    },
+    {
+      "product": "Prism Run",
+      "platforms": [
+        "MAC_OS",
+        "TV_OS"
+      ],
+      "bundle_id": "codes.v1be.prismrun",
+      "apple_id": "6854876715",
+      "usd": "1.99"
+    },
+    {
+      "product": "Slipstream",
+      "platforms": [
+        "MAC_OS",
+        "TV_OS"
+      ],
+      "bundle_id": "codes.v1be.slipstream",
+      "apple_id": "6854876630",
+      "usd": "1.99"
+    },
+    {
+      "product": "Crimson Drift",
+      "platforms": [
+        "MAC_OS",
+        "TV_OS"
+      ],
+      "bundle_id": "codes.v1be.crimsondrift",
+      "apple_id": "6854876730",
+      "usd": "1.99"
+    },
+    {
+      "product": "Emberfall",
+      "platforms": [
+        "MAC_OS",
+        "TV_OS"
+      ],
+      "bundle_id": "codes.v1be.emberfall",
+      "apple_id": "6854876582",
+      "usd": "1.99"
+    }
+  ]
+}
