@@ -2,8 +2,10 @@
 
 Warp Drive is a real-time light-field flight for Apple TV and Mac. The Mac
 viewer uses the same `FlightRenderer`, `Flight.msl`, horizon profile, and
-flight settings as the tvOS app; it adds a native SwiftUI presentation layer
+scene controls as the tvOS app. It adds a native SwiftUI presentation layer
 for previewing, tuning, replaying, and exporting the scene.
+
+The Apple TV app also offers Cinematic 24 fps in Flight controls.
 
 ## Targets
 

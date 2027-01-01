@@ -2,7 +2,7 @@
 
 ## Rendering
 
-`WarpDriveView` uses the macOS ScreenSaver framework to drive a Metal layer. It requests 60 frames per second at full size and 30 in the settings preview. Animation follows elapsed time, so a missed frame doesn't slow the flight.
+`WarpDriveView` uses the macOS ScreenSaver framework to drive a Metal layer. Smooth targets 60 frames per second at full size and 30 in the settings preview. Cinematic samples elapsed time at 24 frames per second. Animation follows elapsed time, so a missed frame doesn't slow the flight.
 
 `Resources/Flight.metal` projects 2,400 particles at two points in time. Each pair of projected positions defines a light trail. The upper and lower trails converge at slightly different points behind the horizon.
 
@@ -18,6 +18,8 @@ Use a Mac with the Xcode command line tools. The build creates an ad hoc signed 
 ./build.sh
 ./build/HostCheck "$PWD/Output/Warp Drive.saver"
 ```
+
+Run `./Tests/CheckFrameRate.sh` after building to verify Save, Cancel, restoration and GPU frame counts in a temporary copy with isolated preferences.
 
 The test host loads the bundle, checks preview and full-size views, resizes them, counts completed GPU frames and tests pause and resume. For an additional presentation check, run the following command on an awake, unlocked Mac. It briefly shows two windows.
 
