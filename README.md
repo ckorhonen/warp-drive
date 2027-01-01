@@ -22,6 +22,21 @@ With the Xcode command line tools installed, run `./build.sh`. The local build a
 
 See [Development](Docs/Development.md) for the rendering details, playback checks and video export instructions.
 
+## Apple TV and Mac app
+
+The universal tvOS + macOS app project lives in [Apps/WarpDrive](Apps/WarpDrive/).
+It uses the same Metal flight field and settings on both platforms. Generate or
+open the Xcode project, then build the `WarpDriveMac` or `WarpDrive` scheme:
+
+```sh
+cd Apps/WarpDrive
+xcodegen generate
+xcodebuild -project WarpDrive.xcodeproj -scheme WarpDriveMac \
+  -configuration Release -destination 'platform=macOS,arch=arm64' build
+```
+
+[Explore the flights](https://warp.v1be.codes/) · [Website source](Site/) · [Screenshots, previews and press kits](Marketing/README.md)
+
 ## Project information
 
 Warp Drive is licensed under the [MIT License](LICENSE). Please follow the

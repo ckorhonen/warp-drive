@@ -1,0 +1,12 @@
+name = "warp-flights-v1be-codes"
+main = "src/worker.js"
+compatibility_date = "2026-12-28"
+workers_dev = false
+
+routes = [
+  { pattern = "warp.v1be.codes", custom_domain = true },
+]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
