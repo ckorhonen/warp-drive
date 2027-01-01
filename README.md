@@ -2,7 +2,7 @@
 
 A Mac screen saver that sends blue and amber starlight streaming past a rippling white horizon. Metal draws each frame in real time, so the stars keep changing as you fly.
 
-**[Download Warp Drive for macOS](https://github.com/ckorhonen/warp-drive/releases/latest/download/Warp-Drive-macOS.zip)** · [15-second preview](https://github.com/ckorhonen/warp-drive/releases/latest/download/Warp-Drive-1080p60.mp4) · [Release notes](https://github.com/ckorhonen/warp-drive/releases/latest)
+**[Download for Mac](https://github.com/ckorhonen/warp-drive/releases/download/v1.1.0/Warp-Drive-macOS.zip)** · [Cinematic · 24 fps](https://github.com/ckorhonen/warp-drive/releases/download/v1.1.0/Warp-Drive-1080p24.mp4) · [Smooth · 60 fps](https://github.com/ckorhonen/warp-drive/releases/download/v1.1.0/Warp-Drive-1080p60.mp4) · [Checksums](https://github.com/ckorhonen/warp-drive/releases/tag/v1.1.0)
 
 ![Blue and amber star trails radiating from a glowing horizon](Docs/preview.jpg)
 
@@ -16,6 +16,14 @@ Requires macOS 13 or later and a Metal-capable Mac. The download is signed with 
 
 The screen saver runs silently and works offline. To uninstall it, select another screen saver and remove `Warp Drive.saver` from `~/Library/Screen Savers/`.
 
+## Choose a frame rate
+
+In **System Settings → Screen Saver**, select Warp Drive and open **Options**. Choose **Cinematic (24 fps)** and save. **Smooth (60 fps)** is the default. Both modes cover the same distance in the same time. The small settings preview normally runs at up to 30 fps.
+
+On Apple TV, press **Select**, move to **Frame rate** and press **Left** or **Right**. The app remembers your choice. This setting applies to the screen saver and the Apple TV app. The standalone Mac viewer keeps its original frame rate.
+
+![Frame rate selected in the Apple TV controls](Docs/controls.jpg)
+
 ## Build from source
 
 With the Xcode command line tools installed, run `./build.sh`. The local build appears in `Output/Warp Drive.saver`.
@@ -25,7 +33,7 @@ See [Development](Docs/Development.md) for the rendering details, playback check
 ## Apple TV and Mac app
 
 The universal tvOS + macOS app project lives in [Apps/WarpDrive](Apps/WarpDrive/).
-It uses the same Metal flight field and settings on both platforms. Generate or
+Both apps share the Metal flight field. Generate or
 open the Xcode project, then build the `WarpDriveMac` or `WarpDrive` scheme:
 
 ```sh
